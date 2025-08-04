@@ -1,0 +1,868 @@
+6	live12-1.mp3
+7	live12-2.mp3
+9	live11-1.mp3
+10	live11-2.mp3
+11	live11-3.mp3
+13	Episode_401_-_04-25-08.mp3
+15	Episode_848_-_03-09-11.mp3
+17	02 Symphony 3 in F Mayor 1est. Mov.wma
+18	03 Rastlose Liebe.wma
+19	05 Requiem.- tuba mirum.wma
+20	06 Annees de pelerinage.wma
+21	07 Romeo and Juliet.wma
+22	08 Symphony No. 1 in B flat major.wma
+23	09 Tango.wma
+24	10 Tristan e Islode.wma
+25	11 La taberna del Puerto.wma
+26	12 Cello concerto.wma
+27	13 Dream Children.wma
+28	14 Violin concerto In F major Op.7.wma
+29	15 Symphony No. 85 B flat major.wma
+30	16 Les Filles de Cadiz.wma
+31	17 On a Overgrown Path.wma
+34	01 Deposuit potentes.wma
+35	02 Esurientes.wma
+36	03 Suscepit Israel.wma
+37	04 Sicut locutus est.wma
+38	05 Gloria Patri.wma
+39	06 Sicut erat in principio.wma
+40	07 Antiphon.wma
+41	08 Te Deum.wma
+42	09 Jubilate Deo.wma
+43	10 Me Beloved spake.wma
+44	11 O God, Thou art my God.wma
+45	12 Lord, how long wilt Thou be angry.wma
+46	13 Remember not, Lord our offences.wma
+47	14 Hear my prayer, O Lord.wma
+48	15 Funeral March.wma
+49	16 Man that is born of a woman.wma
+50	17 In the midst of life.wma
+51	18 Canzona.wma
+52	19 Thou knowest, Lord.wma
+53	20 Funeral March.wma
+56	01 Lamento d' Ariannna.wma
+57	02 Horn Concerto No. 3.wma
+58	03 Horn Concerto No. 3.wma
+59	04 Horn Concerto No. 3.wma
+60	05 St. Paul's Suite.wma
+61	06 St. Paul's Suite.wma
+62	07 St. Paul's Suite.wma
+63	08 St. Paul's Suite.wma
+64	09 On the Idle Hill of Summer.wma
+65	10 Wiegenlied.wma
+66	11 Andante cantabile.wma
+67	12 Asturias.wma
+68	13 From Bohemia's Meadows and Groves.wma
+71	01 Piano Sonata in B Flat, K333 - Allegretto Grazioso.wma
+72	02 Violin Concerto - Aria II.wma
+73	03 Suor Angelica - Senza Mamma.wma
+74	04 Rigoletto Paraphrase (excerpt).wma
+75	05 The Diary Of One Who Disappeared.wma
+76	06 Adieu Ces Bons Vins de Lannoys.wma
+77	07 Benedicta Es Celorium.wma
+78	08 String Quartet No 1 - Rondo- Allegro Vivace.wma
+79	09 Souvenirs - Hesitation Waltz (A Bedroom Affair).wma
+80	10 Symphony No 8 - Adagio, Feierlich langsam, doch nicht schleppend (excerpt).wma
+81	11 Piano Sonata in E Flat, Op27 No 1 - Allegro Vivace.wma
+82	12 Norma - Oh, rimembranza.wma
+83	13 Waltz in E Flat, Op 18, Grande valse brillante.wma
+84	14 Competition 1.wma
+85	15 Competition 2.wma
+86	16 Competition 3.wma
+87	17 Competition 4.wma
+89	01 From Holberg's Time, Praeludium.wma
+90	02 From Holberg's Time, Sarabande.wma
+91	03 From Holberg's Time, Gavotte.wma
+92	04 From Holberg's Time, Air.wma
+93	05 From Holberg's Time, Rigaudon.wma
+94	06 Finlandia, op.26.wma
+95	07 Vitava (The Moldau).wma
+96	08 Les Preludes.wma
+99	01 The Today Program Part 1.wma
+100	02 The Today Program Part 2.wma
+101	03 Bonus Track.wma
+193	01 Handel- Arias for Durastanti.wma
+194	02 Is Any Afflicted.wma
+195	03 Nicola Matteis- Ayres for the violin.wma
+196	04 An English Ladymass.wma
+197	05 Lord Herbert of Cherbury's Lute Book.wma
+198	06 Verse Anthems- Hear, O Heav'ns.wma
+199	07 Trio Sonatas- Sonata No.1 in E flat.wma
+200	08 Schubert- Octet in F.wma
+201	09 Theodora Aria- With Darkness, deep.wma
+202	10 Three Suites- Suite No.1 in G minor.wma
+203	11 Sweeter Than Roses- Celia has a Thousand Charmes.wma
+204	12 Agripinna- Aria- L'alma mia.wma
+205	13 Fresh Keyboard Fruits Seven sonatas.wma
+206	14 Trio- Vivere e non amar.wma
+207	15 Ayo visto lo mapamundo.wma
+208	16 La Spagna.wma
+209	17 Piano sonatas Sonata no. 2 in d minor, Op. 14- II Allegro marcato.wma
+210	18 RUSSIAN CHURCH MUSIC.wma
+211	19 Ottone, re di germania Aria- Del minacciar del vento.wma
+212	20 Ottone- Duet- A' teneri affetti.wma
+213	21 WALTON.wma
+215	a mad world, my masters.m4b
+217	01 Blumenfest Polka.wma
+218	03 Sonata No. 7 in B-flat major - third mvmt.wma
+219	04 xarcarsas-ribayaz.wma
+220	05 Glinka M - Farewell to St Petersburg-'Cradle Song'.wma
+221	06 Principia.wma
+222	07 Thais - Meditation.wma
+223	08 The Padstow Lifeboat.wma
+224	10 Message - Cantabile.wma
+225	11 La plus que lente - Valse.wma
+226	12 Symphony No. 6, third mvmt.wma
+227	13 Sonata in A major, D 664 - 2nd Mvt.wma
+228	14 The Berserking- A Concerto for Piano and Orchestra.wma
+229	15 Nunc gaudeant matarna.wma
+230	16 turandot-puccini.wma
+232	04 Symphony No. 5 in C minor ('Fate') Op. 67- First Movement.wma
+233	05 Rondo on 'Go To the Devil', for piano in C major, H. 3.wma
+234	06 Linda di Chamounix, opera- O luce di quest'anima.wma
+235	07 Orfeo, opera- Chi mai dell'Erebo.wma
+236	08 Euridice, opera- In mille guise...Al canto, al ballo.wma
+237	09 Concerto for piano & orchestra, No 6 in B flat major- Movement 1.wma
+238	10 Concerto for piano & orchestra, No 6 in B flat major- Movement 2.wma
+239	11 Concerto for piano & orchestra, No 6 in B flat major- Movement 3.wma
+240	13 Messiah, oratorio, HWV 56- Hallelujah.wma
+242	01 Eugene Onegin- Waltz.wma
+243	01 Le nozze di Figaro.wma
+244	02 Le nozze di Figaro.wma
+245	02 TRAVIATA  BRINDIS.wma
+246	03 La Faniculla del West.wma
+247	03 La traviata.wma
+248	04 La traviata.wma
+249	04 RUSALKA  O SILVER MOON.wma
+250	05 Carmen- Toreador Chorus.wma
+251	05 La traviata.wma
+252	06 Carmen- Je Dis Que Rien Ne M'Epouvante.wma
+253	06 La traviata.wma
+254	07 Madam Butterfly Humming Chorus.wma
+255	07 Pagliacci.wma
+256	08 L'ELIXIR D'AMORE  UNA FURTIVA LAGRIMA.wma
+257	08 Pagliacci.wma
+258	09 Fidelio Oh Welche Lust (Prisoners' Chorus).wma
+259	09 Pagliacci.wma
+260	10 Il barbiere di Siviglia.wma
+261	10 TOSCA  RECONDITA ARMONIA.wma
+262	11 Il barbiere di Siviglia.wma
+263	11 TOSCA  VISSI D'ARTE.wma
+264	12 La boheme.wma
+265	12 La Gioconda Cielo E Mar.wma
+266	13 La boheme.wma
+267	13 Lakme- Viens, Mallika...Dome Pais Le Jasmin.wma
+268	14 Lady Macbeth of Mtsensk.wma
+269	14 Track 14.wma
+270	15 Track 15.wma
+271	15 Turandot.wma
+272	16 Pellease et Melisande.wma
+273	17 Don Giovanni.wma
+274	18 Don Giovanni.wma
+278	01 Adagio, From Clarinet Concerto.wma
+279	02 Adagio for Strings.wma
+280	03 Adagio, From Sonata Pathetique.wma
+281	04 Andante, From Piano Concerto No. 21 'Elvira Madigan'.wma
+283	01 Se qual gurriero io fossi... celeste Aida.wma
+284	02 Or, di vulcano al tempio.wma
+285	03 Ritorna vincitor.wma
+286	04 Gloria all'egitto.wma
+287	05 O re, pei sacri numi.wma
+288	06 Qui Radames verra... o patria mia.wma
+289	07 Ciel! Mio padre!... Rivedra! Le foreste imbalsamate.wma
+290	08 Pur ti riveggo, mia dolce Aida.wma
+291	09 Vorrei salvarlo... gia sacerdoti adunans!.wma
+292	10 Qual gemito!... Morir, si pura e bella!... O terra, addio.wma
+293	11 Aida IV.ii La fatal pietra sovra me si chiuse.wma
+294	12 Aida IV.ii Presago il core della tua condanna.wma
+295	14 Aida, opera.wma
+297	01 PTAE501.wma
+298	02 PTAE502.wma
+299	03 PTAE503.wma
+300	04 PTAE504.wma
+301	05 PTAE505.wma
+302	06 PTAE506.wma
+303	07 PTAE507.wma
+304	08 PTAE508.wma
+305	09 PTAE509.wma
+306	10 PTAE510.wma
+307	11 PTAE511.wma
+308	12 PTAE612.wma
+309	13 PTAE613.wma
+310	14 PTAE614.wma
+311	15 PTAE615.wma
+312	16 PTAE616.wma
+313	17 PTAE617.wma
+314	18 PTAE618.wma
+315	19 PTAE619.wma
+316	20 PTAE620.wma
+317	21 PTAE621.wma
+318	22 PTAE622.wma
+320	01 Let the Bright Seraphim.wma
+321	02 Echo for Two Flutes - III. Presto.wma
+322	03 Symphony No. 39 - III. Menuetto. Allegretto.wma
+323	04 Martern aller Arten.wma
+324	05 La Boite a joujoux - I. Prelude.wma
+325	06 String Sextet in B - flat Major, Op. 18 - III. Scherzo. Allegro molto.wma
+326	07 Cello Concerto No. 2 - IV. Allegretto vivo.wma
+327	08 Piano Concerto No. 2 in C Minor - I. Moderato.wma
+328	09 Karfreitagszauber.wma
+329	10 Jesu, Joy of Man's Desiring.wma
+330	11 En los Trigales.wma
+331	12 Deep River.wma
+332	13 The Nutcracker - Danse russe (Trepak).wma
+333	14 Hush Little Baby.wma
+334	15 Padre ricevi l'estremo addio.wma
+336	01 American Pie, Pt.1.wma
+337	02 Both Sides Now.wma
+338	03 Maybe.wma
+339	04 The Universal Soldier.wma
+340	05 City of New Orleans.wma
+341	06 Farewell, Angelina.wma
+342	07 Catch the Wind.wma
+343	08 Baker Street.wma
+344	09 The Leaving of Liverpool.wma
+345	10 Someday Soon.wma
+346	11 Rain.wma
+347	12 The Weight.wma
+348	13 Morning of My Life.wma
+350	01 Christus Factus est pro nobis.wma
+351	02 Factus est repente, comminio.wma
+352	03 O viridissima virga, antiphon.wma
+353	04 Chominciamento di gioia.wma
+354	05 Belicha for consort.wma
+355	06 Saltarello 2.wma
+356	07 Intemerata Dei mater, motet for 5 voices.wma
+357	08 Fantasia for lute No 55.wma
+358	10 Entrada.wma
+359	11 Guardame las vacas.wma
+360	12 Faulte d'argent, song for 5 parts.wma
+361	13 Conde Claros.wma
+362	14 Have mercy upon me, O God, consort song for S or A solo, SSATTB & organ or strings (inc. but can be reconstructed).wma
+363	15 La Pastorella Mia.wma
+364	16 Missa Papae Marcelli, for 6 voices- Kyrie.wma
+365	17 Fantasia in C minor.wma
+366	18 Suite for harpsichord in F major- Gigue.wma
+405	01 Karelia - Tableau 2, 'The founding of Viipuri Castle'.wma
+406	02 Symphony No. 3 in D minor - final movement, 'Langsam. Ruhevoll. Empfunden', opening.wma
+407	03 Les 'Nuits d'Ete' - 'L'Absence'.wma
+408	04 Piano Sonata No. 1 in F# minor, Op. 11 - 1st Movt. 'Introduzione. Un poco Adagio - Allegro vivace'.wma
+409	05 Notturno No. 1 in C major - 3rd movt., 'Adagio' and final movt., 'Finale. Presto'.wma
+410	06 The Creation - Part Two, 'Vollendet ist das grosse Werk', opening.wma
+411	07 Second Rhapsody for Orchestra and Piano - opening.wma
+412	08 Symphony No. 3 - extract.wma
+413	09 Favus distillans.wma
+414	10 O quam preciosa.wma
+415	11 String Quartet in E minor, Op. 121 - final movt., 'Allegro', opening.wma
+416	12 Cello Concerto, Op. 129 - second movt., 'Langsam'.wma
+417	13 Fruhlingsstimmen.wma
+419	01 Sinfonia 4 - Part 1.wma
+420	02 Sinfonia 4 - Part 2.wma
+421	03 Sinfonia 4 - Part 3.wma
+422	04 Sinfonia 4 - Part 4.wma
+424	01 Nell Gwyn, incidental music- Pastoral Dance.wma
+425	02 Preludes (25) for piano, Op. 31- Doucement, Suite No 3.wma
+426	04 La Pentola magica, ballet, P 129- Dance of the Tartar Archers.wma
+427	05 Memories of Childhood-- Butterfly in the Meadow.wma
+428	06 Hungarian Children's World- The Little Gypsy.wma
+429	07 Suite (Serenade) for orchestra, Op 3- Adagio.wma
+430	08 Stabat Mater for solo voices, chorus & orchestra, Op 53, M 60- Christe, cum sit hinc exire.wma
+431	09 Symphony No. 5 in C, Op. 57- 'Rest'.wma
+432	10 Trio for piano, violin & cello, No 2 in A, Op 64- Andante.wma
+433	11 Pieces (3) for piano, Op.12- No.1, Prelude (Lento).wma
+434	12 Enchanted Lake, for orchestra, Op 62.wma
+435	13 Singing the Night among Fishing Boats.wma
+436	14 Symphony No. 4 in C minor 'Pursuit of Happiness'- Excerpt.wma
+437	15 Woodland Sketches (10) for piano, Op. 51- To a Wild Rose.wma
+439	01 Winter Bonfire, suite for narrator, boy's chorus, & orchestra, Op. 122- The Departure.wma
+440	02 Mass 'Dum Sacrum Mysterium' for 10 voices- Gloria.wma
+441	03 Symphony No. 29 in A major, K. 201 (K. 186a)- 4th Movement.wma
+442	04 Exsultate, jubilate, motet for soprano & orchestra, K. 165 (K. 158a)- Alleluja.wma
+443	05 Sonata a quattro (String Symphony) No. 1 in G major- 3rd Movement.wma
+444	06 Fantasie-Impromptu for piano in C sharp minor, Op. 66 (posth.), B. 87.wma
+445	07 String quartet, No 1 In E minor 'From My Life'- 4th Movement.wma
+446	08 Rustic Wedding, symphonic poem in E flat major, Op. 26- Serenade.wma
+447	09 Totentanz (I & II), for piano & orchestra, S. 126 (LW H8)- Finale.wma
+448	10 Violin Concerto in D major, Op. 77- 3rd Movement.wma
+449	11 Slavonic Dance No. 15 for orchestra in C major, B. 147-7 (Op. 72-7).wma
+450	12 Work(s)- [Unspecified] Notturno.wma
+451	14 La Vida breve, opera, G 35- Spanish Dance No. 1.wma
+452	15 Gayane, ballet & concert suites- Lezghinka.wma
+453	16 Etude for piano in C sharp minor, Op. 2-1.wma
+454	17 Concerto for Clarinet & String Orchestra in C Minor, Op. 31- 3rd Movement.wma
+456	1 - Introduction.mp3
+457	10 - Walking Right Down The Middle Of Main Street, USA.mp3
+458	11 - The West Side Story.mp3
+459	12 - Closing Credits.mp3
+460	13 - The Crystal Palace.mp3
+461	14 - The Hub.mp3
+462	15 - Conclusion.mp3
+463	2 - The Journey Begins.mp3
+464	3 - Entrance To Main Street, USA.mp3
+465	4 - Crossroads Of An Era.mp3
+466	5 - Town Square.mp3
+467	6 - Main Street Vehicles and the Harmony Barber Shop.mp3
+468	7 - Town Square Exposition Hall.mp3
+469	8 - Forced Perspective.mp3
+470	9 - The Windows Of Main Street.mp3
+472	01 STRING QUARTET in B flat major, Op.4 B17 - 1. Allegro non troppo.wma
+473	02 STRING QUARTET in B flat major, Op.4 B17 - 2. Largo.wma
+474	03 String Quartet in B flat major Op. 4 B17 3 Allegro con brio.wma
+475	04 String Quartet in B flat major Op. 4 B17 4 Finale- andante-allegro guisto-allegro con fuoco.wma
+476	05 Quartetsatz- andante appassionato.wma
+478	01 Viola Sonata in C miner(1823-24)-Adagio-allegro.wma
+479	02 Viola Sonata in C miner(1823-24)-Menuetto(allegro molto).wma
+480	03 Viola Sonata in C miner(1823-24)-Andante con variazioni.wma
+481	04 Clarinet Sonata in E flat major(1824)-Adagio-allegro moderato.wma
+482	05 Clarinet Sonata in E flat major(1824)-Andante.wma
+483	06 Clarinet Sonata in E flat major(1824)-Allegro moderato.wma
+484	07 String Quartet in D major Op. 44 No. 1 - Molto allegro vivace.wma
+485	08 String Quartet in D major Op. 44 No. 1 - Menuetto,un poco allegro.wma
+486	09 String Quartet in D major Op. 44 No. 1 - Andante espressivo ma con moto.wma
+487	10 String Quartet in D major Op. 44 No. 1 - Presto con brio.wma
+489	01 Sextet Op.110- Allegro.wma
+490	02 Piano Sextet in D major Op. 110 - Adagio.wma
+491	03 Sextet Op.110- Menuetto.wma
+492	04 Piano Sextet in D major Op. 110 - Allegro vivace.wma
+493	05 Octet Op.20- Allegro.wma
+494	06 Octet Op.20- Andante.wma
+495	07 Octet Op.20- Scherzo.wma
+496	08 Octet, for Strings, in E flat major Op. 20 - Presto.wma
+498	01 Concerto No1 D minor- Allegro.wma
+499	02 II-  Adagio.wma
+500	03 III-  Allegro.wma
+501	04 Concerto No2 A major- Allegro.wma
+502	05 Larghetto.wma
+503	06 III-  Allegro ma non tanto.wma
+504	07 Concerto No5 F minor- Allegro.wma
+505	08 Largo.wma
+506	09 Presto.wma
+507	10 Fuga.wma
+510	01 Track 1.wma
+511	02 Track 2.wma
+512	03 Track 3.wma
+513	04 Track 4.wma
+514	05 Track 5.wma
+515	06 Track 6.wma
+516	07 Track 7.wma
+517	08 Track 8.wma
+518	09 Track 9.wma
+519	10 Track 10.wma
+520	11 Track 11.wma
+521	12 Track 12.wma
+522	13 Track 13.wma
+523	14 Track 14.wma
+524	15 Track 15.wma
+525	16 Track 16.wma
+526	17 Track 17.wma
+527	18 Track 18.wma
+528	19 Track 19.wma
+529	20 Track 20.wma
+530	21 Track 21.wma
+531	22 Track 22.wma
+532	23 Track 23.wma
+533	24 Track 24.wma
+534	25 Track 25.wma
+535	26 Track 26.wma
+536	27 Track 27.wma
+537	28 Track 28.wma
+538	29 Track 29.wma
+539	30 Track 30.wma
+540	31 Track 31.wma
+541	32 Track 32.wma
+542	33 Track 33.wma
+543	34 Track 34.wma
+544	35 Track 35.wma
+545	36 Track 36.wma
+546	37 Track 37.wma
+547	38 Track 38.wma
+548	39 Track 39.wma
+549	40 Track 40.wma
+550	41 Track 41.wma
+551	42 Track 42.wma
+552	43 Track 43.wma
+553	44 Track 44.wma
+554	45 Track 45.wma
+555	46 Track 46.wma
+557	01 a1.wma
+558	02 a2.wma
+559	03 a3.wma
+560	04 a4.wma
+561	05 a5.wma
+562	06 a6.wma
+563	07 a7.wma
+564	08 a8.wma
+565	09 a9.wma
+566	10 b1.wma
+567	11 b2.wma
+568	12 b3.wma
+569	13 b4.wma
+570	14 b5.wma
+571	15 b6.wma
+572	16 b7.wma
+573	17 b8.wma
+574	18 b9.wma
+575	19 c1.wma
+576	20 c2.wma
+577	21 c3.wma
+578	22 c4.wma
+579	23 c5.wma
+582	01 Sonata no. 1 in G minor Adagio.wma
+583	02 Sonata no. 1 in G minor BWV 1001 - Fuga- Allegro.wma
+584	03 Sonata no. 1 in G minor BWV 1001 - Siciliana.wma
+585	04 Sonata no. 1 in G minor BWV 1001 - Presto.wma
+586	05 Partita no. 1 in B Minor-Allemanda.wma
+587	06 Partita no. 1 in B minor BWV 1002 - Double.wma
+588	07 Partita no. 1 in B minor BWV 1002 - Corrente.wma
+589	08 Partita no. 1 in B minor-  Double-  Presto.wma
+590	09 Partita no. 1 in B minor BWV 1002 - Sarabande.wma
+591	10 Partita no. 1 in B minor BWV 1002 - Double.wma
+592	11 Partita no. 1 in B minor BWV 1002 - Tempo di Borea.wma
+593	12 Partita no. 1 in B minor BWV 1002 - Double.wma
+594	13 Sonata no. 2 in A minor-  Grave.wma
+595	14 Sonata no. 2 in A minor-  Fuga.wma
+596	15 Sonata no. 2 in A minor-  Andante.wma
+597	16 Sonata no. 2 in A minor-  Allegro.wma
+599	01 Child Grove.wma
+600	02 Offertory ' Felix namque'.wma
+601	03 Rondellus 'Flos regalia'.wma
+602	04 Three Parts upon a Ground.wma
+603	05 Oh! that I on wings could rise.wma
+604	06 Sonata in A for oboe, cello, organ & guitar.wma
+605	07 Lift up your heads.wma
+606	08 Rejouissance.wma
+607	09 Qual nave smarrita.wma
+608	10 La bergamasca.wma
+609	11 Thy hand, Belinda ( Dido & Aeneas).wma
+610	12 Pavan.wma
+611	13 Celia has a thousand Charmes.wma
+612	14 Musqetir Mars.wma
+613	15 St Matthew Passion (opening).wma
+614	16 Marche pour la ceremonie des Turcs ( Le bourgeois gentilhomme).wma
+616	01 Stille Nacht.wma
+617	02 O Tannenbaum.wma
+618	03 Der Nussbaum.wma
+619	05 Das Veilchen.wma
+620	06 Innsbuck, Ich Muss Dich Lassen.wma
+621	07 An die Musik.wma
+622	08 Zigeunerleben.wma
+623	09 Wolcum Yole from A ceremony of Carols.wma
+624	10 There Is No rose.wma
+625	11 This Little Babe.wma
+626	12 Balulalow.wma
+627	13 Deo Gracis.wma
+628	14 An der schonen, blauen Donau.wma
+629	15 Vergnugungszug.wma
+630	16 Gold und Silber.wma
+631	17 Eljen a Magyar.wma
+632	18 Wo die Zitronen bluh'n.wma
+633	19 Leichtes Blut.wma
+634	20 Geschichten aus dem Wienerwald.wma
+635	21 Tritsch-Tratsch Polka.wma
+636	22 Radetzky Marsch.wma
+638	01 Abdelazar Suite.wma
+639	02 Egmont Overture.wma
+640	03 A Midsummer Night's Dream- Wedding March.wma
+641	04 Slavonic Dance.wma
+642	05 II Emperor Waltz.wma
+643	06 Prince Igor- Polovtsian Dances.wma
+645	01 Overture 'The Wreckers'.wma
+646	02 Pavane pour une infante defunte.wma
+647	03 Symphony No. 1 3rd Movt Allegro.wma
+648	04 The Nutcracker-Pas de Deux.wma
+649	05 Enigma Variations-VII Troyte, VIII WN, IX Nimrod.wma
+650	06 Symphony No. 3-2nd movt Allegro molto.wma
+651	07 Symphony No. 7-3rd Movt- Presto.wma
+652	08 Siefried's Funeral Music.wma
+653	09 Serenade to music.wma
+654	10 Concerto for 2 pianos-3rd Movt.wma
+659	01 Symphony No. 5 in C minor ('Fate') Op. 67- Allegro con brio.wma
+660	02 Symphony No. 5 in C minor ('Fate') Op. 67- Andante con moto.wma
+661	03 Symphony No. 5 in C minor ('Fate') Op. 67- Allegro.wma
+662	04 Symphony No. 5 in C minor ('Fate') Op. 67- Allegro.wma
+663	05 Symphony No. 1 in C major, Op. 21- Adagio molto - Allegro con brio.wma
+664	06 Symphony No. 1 in C major, Op. 21- Andante cantabile con moto.wma
+665	07 Symphony No. 1 in C major, Op. 21- Menuetto, Allegro molto e vivace.wma
+666	08 Symphony No. 1 in C major, Op. 21- Finale, Adagio - Allegro molto e vivace.wma
+667	09 Track 9.wma
+668	10 Track 10.wma
+669	11 Track 11.wma
+670	12 Track 12.wma
+671	13 Track 13.wma
+674	01 Symphony No. 7, Poco Sostenuto - Vivace.wma
+675	02 Symphony No. 7, Allegretto.wma
+676	03 Symphony No. 7, Presto.wma
+677	04 Symphony No. 7, Allegro con brio.wma
+678	05 Symphony No. 8, Allegro vivace con brio.wma
+679	06 Symphony No. 8, Allegretto scherzando.wma
+680	07 Symphony No. 8, Tempo di minuetto.wma
+681	08 Symphony No. 8, Allegretto vivace.wma
+683	01 Sinfonia.wma
+684	02 I Capuleti e i Montecchi 1-2.wma
+685	03 Odi Capello, generosi amici (Tebaldo, Capellio, Lorenzo).wma
+686	04 Rivenirlo io sapro (Tebaldo, Cappellio).wma
+687	06 Lieto del doce incarno (Romeo, Tebaldo, Cappellio).wma
+688	07 La tremenda ultrice spada (Romeo, Tebaldo, Cappellio).wma
+689	08 I Capuleti e i Montecchi 1-8.wma
+690	09 Oh! quante volte (Giulietta, Lorenzo).wma
+691	10 Si fuggire (Romeo, Giulietta).wma
+692	11 Odi tu- (Romeo, Giulietta).wma
+693	12 I Capuleti e i Montecchi 1-12.wma
+694	13 I Capuleti e i Montecchi 1-13.wma
+695	14 Tace il fragor (Giulietta, Romeo).wma
+697	01 Accorriam... Romeo, Romeo (Montecchi, Tebaldo, Cappellio).wma
+698	02 Oh Dio! (Giulietta, Lorenzo, Romeo, Tebaldo, Cappellio).wma
+699	03 Ne alcun ritorna! (Giulietta, Lorenzo).wma
+700	04 Oh Dio! (Giulietta, Lorenzo).wma
+701	05 Prendi gl'istanti volano (Lorenzo, Giulietta, Cappellio).wma
+702	06 Deh! Padre mio (Giulietta, Cappellio, Lorenzo).wma
+703	08 Chi sai tu- (Tebaldo, Romeo).wma
+704	09 Svana ah! Svana un disperato (Romeo, Tebaldo).wma
+705	10 Siami giunti (Montecchi).wma
+706	12 Tu sola, o mia Giulietta  (Romeo, Giulietta).wma
+707	13 O tu, mia sola speme (Romeo,  Giulietta).wma
+708	14 Ah! Crudel! Que mai facesti- (Giulietta, Romeo).wma
+710	01 Track 1.wma
+711	02 Track 2.wma
+712	03 Track 3.wma
+713	04 Track 4.wma
+714	05 Track 5.wma
+715	06 Track 6.wma
+716	07 Track 7.wma
+717	08 Track 8.wma
+718	09 Track 9.wma
+719	10 Track 10.wma
+720	11 Track 11.wma
+721	12 Track 12.wma
+722	13 Track 13.wma
+723	14 Track 14.wma
+724	15 Track 15.wma
+725	16 Track 16.wma
+744	01 Concerto- 1 Maestoso.wma
+745	02 II- Adagio.wma
+746	03 III- Rondo. Allegro non troppo.wma
+747	04 Two Songs for Alto with Viola and Piano Op. 91, 1- Gestillte Sehnsucht.wma
+748	05 Two Songs for Alto with Viola and Piano Op. 91, 2- Geistliches Wiegenlied.wma
+752	01 String Sextet No.1 in B Flat Major, Op. 18 - Allegro ma non troppo.wma
+753	02 String Sextet No 1 in B flat Major Op 18 - 2 - andante ma moderato.wma
+754	03 Scherzo- Allegro molto.wma
+755	04 Rondo- Poco allegretto e grazioso.wma
+756	05 String Sextet No. 2 in G flat Major Op. 36 - Allegro non troppo.wma
+757	06 Scherzo- Allegro non troppo.wma
+758	07 Poco adagio.wma
+759	08 Poco allegro.wma
+761	01 String Quintet No.1.Op. 88- Allegro non troppo ma con brio.wma
+762	02 String Quintet No.1.Op. 88-  Grave e appassionato.wma
+763	03 String Quintet No.1.Op. 88-  Allegro energico.wma
+764	04 String Quintet No.2. Op. 111.-   Allegro non troppo.wma
+765	05 String Quintet No.2. Op. 111.-  Adagio.wma
+766	06 String Quintet No.2. Op. 111.-Un poco allegretto.wma
+767	07 String Quintet No.2. Op. 111.-Vivace ma non troppo presto.wma
+866	01 A Winter Idyll.wma
+867	02 An English Suite.wma
+868	03 Music for Children.wma
+869	04 Piano Concerto No.2 in C minor Op.126.wma
+870	05 Rout for Orchestra and Soprano.wma
+871	06 Piano Concerto No. 5 in F minor (A Stroll through the Meadows).wma
+872	07 Symphony No. 4 Op. 53.wma
+873	08 Serenade for Strings, Op. 12.wma
+874	09 Mediterranean.wma
+875	10 Scottish Dances Op. 59.wma
+876	11 Suite The Three Men.wma
+877	12 Russian Scenes.wma
+878	13 En Voyage (City Lights).wma
+879	14 London Fields.wma
+880	15 Dynamic Triptych for Piano and Orchestra Op. 88.wma
+882	01 Riccardo primo.wma
+883	02 Symp #2, Scherzo.wma
+884	03 Mary at the feet of Christ.wma
+885	04 Symp #3 3rd movement.wma
+886	05 Adieux de l'hotesse arabe.wma
+887	06 Gregoriana Concto, 1st mov.wma
+888	07 Dracula- Charing X station.wma
+889	08 La Mort De Sardanapole.wma
+890	09 West Side Story.wma
+891	10 Fireworks Flourish.wma
+892	11 Tristan Und Isolde- Liebestod.wma
+893	12 Send in the Clowns ( a little night music).wma
+894	13 A Fellow Needs a Girl.wma
+895	14 Piano qtet #1 in G minor, Allegro.wma
+896	15 Pastoral, 3rd movmt.wma
+934	01 Overture.wma
+935	02 L'amour est un oiseau rebelle.wma
+936	03 Pres des ramparts de Seville.wma
+937	04 Les Triangles des sistres Tintaient.wma
+938	05 Votre toast.wma
+939	06 Car nous l'avons humblement.wma
+940	07 La fleur que tu m'avais jetee.wma
+941	08 Melons! Coupons.wma
+942	09 Je dis, que rien ne m'epouvante.wma
+943	10 L'on m'avait avertie que tu n'etais pas loin.wma
+945	21 Episode 21_ Mike's Japanese Adven.mp3
+946	22 Episode 22_ An Aural Day in Tokyo.mp3
+947	23 Episode 23_ The Return of the Dis.mp3
+948	24 Episode 24_ Pixar and Princesses.mp3
+949	25 Episode 25_ Oswald the Not-so-Luc.mp3
+950	27 Episode 27_ Mike and the Muppets.mp3
+951	28 Episode 28_ Animators, Muppets an.mp3
+952	38 Episode 38_ Fraggles Are Gonna Wr.mp3
+953	39 Episode 39_ Don't Need Privilege.mp3
+954	The Outtakes_ Part 2 (Explicit!).mp3
+956	01 Symphonic Sketches - 'Jubilee'.wma
+957	02 Three Places in New England - 'The Housatonic at Stockbridge' (ending).wma
+958	03 Appalachian Spring - Variations of a Shaker Tune.wma
+959	04 Harmonium - 'Negative Love' (extract).wma
+960	05 Susie Asado.wma
+961	06 La traviata - Act 3, 'Parigi, o cara'.wma
+962	07 Piano Sonata No. 59 in E flat major, Hob 49 - 2nd movement, Adagio e cantabile (opening).wma
+963	08 The Marriage of Figaro - Act 1, Duettino - 'Se vuol ballare'.wma
+964	09 Concerto for Orchestra - finale, Pesante (opening).wma
+965	11 Cello Sonata No. 2 in G minor - 4th movement, Allegro vivo.wma
+966	12 Symphony No. 6 - finale, Allegro moderato (opening).wma
+967	13 Lamentations - 'lod. Manum suam misit hostis...'.wma
+968	15 Abii ne viderem - (extract).wma
+969	16 Mystery Piano Sonata.wma
+970	17 Requiem - Offertorio.wma
+972	01 Suite for cello No. 6 in D major, Prelude.wma
+973	02 Cello Sonata No. 3 in A major - Scherzo.wma
+974	03 Cello Concerto - first movement.wma
+975	04 Bachianas Brasileiras No. 5.wma
+976	05 Cello Concerto No. 6 in D major.wma
+977	06 'Le Domain de la Bete'.wma
+978	07 Piano Sonata No. 11 in A major.wma
+979	08 'Joyous Easter Hymn'.wma
+980	09 String Quartet No. 14 in D minor.wma
+981	10 62- Holst - The Planets 'Neptune'.wma
+982	11 Symphony No. 8 - second movement.wma
+983	12 'Flammis orci ne succedar'.wma
+984	13 62- Arensky - Piano Trio No. 1 in D minor.wma
+985	14 In the Mists - Molto Adagio.wma
+986	15 62- Reger - Abendgang (Evening Walk).wma
+987	16 String Quartet in G minor.wma
+988	17 62- Debussy - Pelleas et Melisande 'Mes longs cheveux descendent..'.wma
+990	Charm2-1.wma
+991	Charm2-2.wma
+992	Charm2-3.wma
+993	Charm2-4.wma
+994	Charm2-5.wma
+995	Charm2-6.wma
+997	01 O Maria, Deu marie.wma
+998	02.wma
+999	03 Ecce concipies.wma
+1000	04 Polyhymnia Caduceatrix.wma
+1001	05 Joshep, du Sohn David.wma
+1002	06 Cherubic Hymn.wma
+1003	07.wma
+1004	08.wma
+1005	09.wma
+1006	10.wma
+1007	11 Silent Night.wma
+1008	12.wma
+1009	13 Ave Maria.wma
+1010	14.wma
+1011	15 Bululalow.wma
+1013	(Disc 2) 01 - All I Want For Christmas Is You (LP Version).mp3
+1014	(Disc 2) 02 - The Christmas Song (Holiday Remix).mp3
+1015	(Disc 2) 03 - Have Yourself A Merry Little Christmas.mp3
+1016	(Disc 2) 04 - The Milennium Prayer.mp3
+1017	(Disc 2) 05 - White Christmas.mp3
+1018	(Disc 2) 06 - Christmas Day.mp3
+1019	(Disc 2) 07 - I Don't Wanna Spend One More Christmas Without.mp3
+1020	(Disc 2) 08 - My Only Wish (This Year).mp3
+1021	(Disc 2) 09 - Holiday Celebrate.mp3
+1022	(Disc 2) 10 - Christmas Time.mp3
+1023	(Disc 2) 11 - Sleigh Ride.mp3
+1024	(Disc 2) 12 - All I Want For Christmas (Is My Two Front Teet.mp3
+1025	(Disc 2) 13 - Deck the Halls.mp3
+1026	(Disc 2) 14 - Silent Night.mp3
+1027	(Disc 2) 15 - Jingle Bells.mp3
+1028	(Disc 2) 16 - When You Wish Upon A Star.mp3
+1029	(Disc 2) 17 - Rockin' Around The Christmas Tree.mp3
+1030	(Disc 2) 18 - Blue Christmas.mp3
+1031	(Disc 2) 19 - Wombling Merry Christmas.mp3
+1032	(Disc 2) 20 - Stay Another Day.mp3
+1033	(Disc 3) 01 - Last Christmas (Single Version).mp3
+1034	(Disc 3) 02 - I Have A Dream.mp3
+1035	(Disc 3) 03 - O Holy Night.mp3
+1036	(Disc 3) 04 - Pie Jesu.mp3
+1037	(Disc 3) 05 - Merry Christmas Baby.mp3
+1038	(Disc 3) 06 - Let It Snow! Let It Snow! Let It Snow!.mp3
+1039	(Disc 3) 07 - Santa Baby (Remastered 2001).mp3
+1040	(Disc 3) 08 - Joy To The World.mp3
+1041	(Disc 3) 09 - Do You Hear What I Hear.mp3
+1042	(Disc 3) 10 - Winter Wonderland.mp3
+1043	(Disc 3) 11 - I'll Be Home For Christmas.mp3
+1044	(Disc 3) 12 - Oh Happy Day.mp3
+1045	(Disc 3) 13 - O Christmas Tree.mp3
+1046	(Disc 3) 14 - Auld Lang Syne.mp3
+1047	(Disc 3) 15 - Mary's Boy Child.mp3
+1048	(Disc 3) 16 - What Christmas Means To Me.mp3
+1049	(Disc 3) 17 - Walking In The Air.mp3
+1050	(Disc 3) 18 - When A Child Is Born.mp3
+1051	(Disc 3) 19 - The Power Of Love.mp3
+1052	(Disc 3) 20 - Winter Wonderland.mp3
+1053	(Disc 3) 21 - It's Beginning To Look A Lot Like Christmas.mp3
+1054	(Disc 4) 01 - Angels We Have Heard On High.mp3
+1055	(Disc 4) 02 - The Holly And The Ivy.mp3
+1056	(Disc 4) 03 - O Little Town Of Bethlehem.mp3
+1057	(Disc 4) 04 - Away In A Manger.mp3
+1058	(Disc 4) 05 - O Come All Ye Faithfull.mp3
+1059	(Disc 4) 06 - Hark! The Herald Angels Sing.mp3
+1060	(Disc 4) 07 - We Three Kings.mp3
+1061	(Disc 4) 08 - The First Nowell.mp3
+1062	(Disc 4) 09 - I Saw Three Ships.mp3
+1063	(Disc 4) 10 - Deck The Halls.mp3
+1064	(Disc 4) 11 - Ding Dong Merrily On High.mp3
+1065	(Disc 4) 12 - Cherry Tree Carol.mp3
+1066	(Disc 4) 13 - Come To the Manger.mp3
+1067	(Disc 4) 14 - It Came Upon A Midnight Clear.mp3
+1068	(Disc 4) 15 - Personent Hodie.mp3
+1069	(Disc 4) 16 - O Come, O Come Emmanuel.mp3
+1070	(Disc 4) 17 - Hail Blessed Virgin Mary.mp3
+1071	(Disc 4) 18 - The Seven Joys Of Mary.mp3
+1072	(Disc 4) 19 - Once In Royal David's City.mp3
+1073	(Disc 4) 20 - Sussex Carol.mp3
+1074	(Disc 4) 21 - As With Gladness Men Of Old.mp3
+1075	(Disc 4) 22 - While Shepherds Watched.mp3
+1076	001 All I Want For Christmas (Is My_.mp3
+1077	001 Angels We Have Heard On High.mp3
+1078	001 Christmas Bop.mp3
+1079	001 Holiday Celebrate.mp3
+1080	001 I Believe.mp3
+1081	001 I Have A Dream.mp3
+1082	001 I Saw Three Ships.mp3
+1083	001 Last Christmas (Single Version).mp3
+1084	001 Merry Christmas Everyone.mp3
+1085	001 Merry X-Mas Everybody.mp3
+1086	001 O Come, O Come Emmanuel.mp3
+1087	001 Winter Wonderland.mp3
+1088	001 Wintersong.mp3
+1089	001 Wombling Merry Christmas.mp3
+1090	002 Blue Christmas.mp3
+1091	002 Ding Dong Merrily On High.mp3
+1092	002 The Holly And The Ivy.mp3
+1093	003 Away In A Manger.mp3
+1094	003 Cherry Tree Carol.mp3
+1095	004 Come To the Manger.mp3
+1096	004 The Seven Joys Of Mary.mp3
+1097	005 Personent Hodie.mp3
+1098	006 While Shepherds Watched.mp3
+1099	01 - It's The Most Wonderful Time Of The Year.mp3
+1100	01 _2000 Miles.mp3
+1101	01 All I Want For Christmas Is You_.mp3
+1102	01 Auld Lang Syne.mp3
+1103	01 Christmas Day.mp3
+1104	01 Christmas Time (Don't Let The Be.mp3
+1105	01 Christmas Time.mp3
+1106	01 Deck The Halls 1.mp3
+1107	01 Deck the Halls.mp3
+1108	01 Do You Hear What I Hear.mp3
+1109	01 Dream A Dream.mp3
+1110	01 Driving Home For Christmas.mp3
+1111	01 Early Christmas Morning.mp3
+1112	01 Fairytale of New York.mp3
+1113	01 Hark! The Herald Angels Sing.mp3
+1114	01 Have Yourself A Merry Little Chr.mp3
+1115	01 I Don't Wanna Spend One More Chr.mp3
+1116	01 I'll Be Home For Christmas.mp3
+1117	01 It's Beginning To Look A Lot Lik.mp3
+1118	01 It's The Most Wonderful Time Of_.mp3
+1119	01 Jingle Bells.mp3
+1120	01 Joy To The World.mp3
+1121	01 Let It Snow! Let It Snow! Let It.mp3
+1122	01 Love On Layaway.mp3
+1123	01 Mary's Boy Child _ Oh My Lord.mp3
+1124	01 Mary's Boy Child.mp3
+1125	01 Merry Christmas Baby.mp3
+1126	01 My Only Wish (This Year).mp3
+1127	01 O Christmas Tree.mp3
+1128	01 O Holy Night.mp3
+1129	01 O Little Town Of Bethlehem.mp3
+1130	01 Oh Happy Day.mp3
+1131	01 Once In Royal David's City.mp3
+1132	01 Over The Rainbow.mp3
+1133	01 Pie Jesu.mp3
+1134	01 Proper Crimbo (Single Version).mp3
+1135	01 Rockin' Around The Christmas Tre.mp3
+1136	01 Santa Baby (Remastered 2001).mp3
+1137	01 Santa Claus Is Comin' To Town.mp3
+1138	01 Silent Night.mp3
+1139	01 Sleigh Ride.mp3
+1140	01 Stay Another Day.mp3
+1141	01 Stop The Cavalry.mp3
+1142	01 The Christmas Song (Holiday Remi.mp3
+1143	01 The Little Drummer Boy.mp3
+1144	01 The Milennium Prayer.mp3
+1145	01 The Power Of Love.mp3
+1146	01 Walking In The Air.mp3
+1147	01 We Three Kings.mp3
+1148	01 What Christmas Means To Me.mp3
+1149	01 When A Child Is Born.mp3
+1150	01 When You Wish Upon A Star.mp3
+1151	01 White Christmas.mp3
+1152	01 Winter Wonderland.mp3
+1153	02 - Fairytale of New York.mp3
+1154	02 It Came Upon A Midnight Clear.mp3
+1155	02 O Come All Ye Faithfull.mp3
+1156	03 - 2000 Miles.mp3
+1157	03 Hail Blessed Virgin Mary.mp3
+1158	03 The First Nowell.mp3
+1159	04 - Merry Christmas Everyone.mp3
+1160	04 Sussex Carol.mp3
+1161	05 - Driving Home For Christmas.mp3
+1162	05 As With Gladness Men Of Old.mp3
+1163	06 - Stop The Cavalry.mp3
+1164	07 - I Believe.mp3
+1165	08 - Early Christmas Morning.mp3
+1166	09 - Love On Layaway.mp3
+1167	10 - Dream A Dream.mp3
+1168	11 - Merry X-Mas Everybody.mp3
+1169	12 - Proper Crimbo (Single Version).mp3
+1170	13 - Christmas Time (Don't Let The Bells End).mp3
+1171	14 - Over The Rainbow.mp3
+1172	15 - Wintersong.mp3
+1173	16 - The Little Drummer Boy.mp3
+1174	17 - Santa Claus Is Comin' To Town.mp3
+1175	18 - Christmas Bop.mp3
+1176	19 - Mary's Boy Child _ Oh My Lord.mp3
+1183	01 L'Incoronazione de Poppea.wma
+1184	01 Pergolesi.wma
+1185	02 44- Saint-Saens - The Carnival of the Animals.wma
+1186	02 A.wma
+1187	03 Mozart.wma
+1188	04 Beethoven.wma
+1189	05 F.wma
+1190	05 Hindemith.wma
+1191	06 Concerto de violino em Mi.wma
+1192	06 Tchaikovsky.wma
+1193	07 Beethoven.wma
+1194	07 J.wma
+1195	08 Debussy.wma
+1196	08 G.wma
+1197	09 Puccini.wma
+1198	09 Y.wma
+1199	10 Couperin.wma
+1200	10 L.wma
+1201	11 Blow.wma
+1202	12 O.wma
+1203	12 Wagner.wma
+1204	13 Concerto para Violoncelo e Mi menor - excerto.wma
+1205	13 Suk.wma
+1206	14 Arnold.wma
+1207	15 Jungle Book.wma
+1208	16 T.wma
+1209	17 U.wma
+1210	18 V.wma
+1211	19 X.wma
+1215	01 A Hymn to the Mother of God.wma
+1216	02 Quatre motets pour le temps de Noel - 'Videntes stellam'.wma
+1217	03 In the bleak mid-winter.wma
+1218	04 Jesu, Thou the Virgin-born.wma
+1219	05 It came upon the Midnight Clear.wma
+1220	06 El Rorro.wma
+1221	07 Christmas Eve Suite - 'Ovysen and Kolyada Procession'.wma
+1222	08 L'Enfance du Christ - 'The Shepherds' Farewell'.wma
+1223	09 Fur unto us a child is born.wma
+1224	10 Cantata No 65 'Epiphany' - first movement, 'Chorus- Sie Werden aus Saba alle kommen'.wma
+1225	11 Christmas Oratorio - Part One, Chorus- 'Jauchzet, frohlocket'.wma
+1226	12 Concerto for strings 'Il riposo - per il Santissimo Natale', RV270 - First Movement, 'Allegro'.wma

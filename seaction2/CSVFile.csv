@@ -1,0 +1,25 @@
+﻿;Manage worksheets and workbooks (25-30%)
+;Import data into workbooks
+1;import data from text files
+2;import data from online sources
+;Navigate within workbooks
+3;search for data within a workbook
+4;navigate to named cells, ranges, or workbook elements
+5;insert and remove hyperlinks
+;Format worksheets and workbooks
+6;modify page setup
+7;adjust row height and column width
+8;customize headers and footers
+9;customize options and views
+10;manage the Quick Access toolbar
+11;display and modify worksheets in different views
+12;freeze worksheet rows and columns
+13;change window views
+14;modify built-in workbook properties
+15;Display formulas
+;Prepare workbooks for collaboration and distribution
+16;set a print area
+17;save and export workbooks in alternative file formats
+18;configure print settings
+19;inspect workbooks and correct issues
+20;manage comments and notes
